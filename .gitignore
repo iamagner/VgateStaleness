@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.Python
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Ferramentas / cache de teste
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Artefatos gerados pelo próprio vgate
+.vgate/
+repo-map.json
+*.jsonl
+
+# Editor / SO
+.vscode/
+.idea/
+*.swp
+.DS_Store

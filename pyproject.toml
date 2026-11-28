@@ -1,0 +1,23 @@
+# ---------------------------------------------------------------------------
+#  Copyright © Kaique Almeida <kaiquedev@outlook.com.br>
+#  All rights reserved.
+#  Licensed under the Apache License, Version 2.0.
+# ---------------------------------------------------------------------------
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vgate"
+version = "0.1.0"
+description = "A verification gate that refuses to ship on unverified evidence."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+vgate = "vgate.cli:main"
+
+[tool.setuptools]
+packages = ["vgate"]
