@@ -1,6 +1,6 @@
 # vgate
 
-Ferramenta de verificação pra pipelines onde alguém — pessoa ou agente — afirma
+Ferramenta de verificação pra pipelines onde alguém pessoa ou agente afirma
 ter lido um arquivo, rodado um teste ou tomado uma decisão, e você precisa que
 essa afirmação seja checável depois, não só uma promessa.
 
